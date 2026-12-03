@@ -2,17 +2,18 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Crônicas de Crisóres | Conselho Editorial v0.6</title>
+<title>Crônicas de Crisóres | Conselho Editorial v0.7</title>
 <style>
-:root{--bg:#10141c;--panel:#171e29;--panel2:#202a36;--inset:#111924;--line:#344151;--line2:#465361;--text:#eaf0ed;--muted:#aab9bd;--accent:#e9c58a;--accent2:#fde3ab;--green:#94dbc3;--rose:#f4a8aa;--blue:#bbd4f6;--radius:14px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}button,textarea,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}header{display:flex;gap:20px;align-items:center;justify-content:space-between;padding:18px 26px;background:#141d29;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.identity{display:flex;align-items:center;gap:14px}.crest{height:44px;width:44px;border:1px solid #8c7043;color:var(--accent);border-radius:12px;display:grid;place-items:center;font-family:Georgia,serif;font-size:28px;background:#2b2927}header h1{margin:0;font-family:Georgia,serif;font-size:25px;line-height:1.2;font-weight:700;letter-spacing:.1px}.sub{font-size:12px;color:var(--muted);margin-top:3px}.actionsTop{display:flex;gap:8px;align-items:center}.chip{border:1px solid #4c5b65;background:#26313a;color:#d9e4e1;border-radius:20px;padding:6px 10px;font-size:11px;white-space:nowrap}.btn{border:1px solid #586574;background:#283342;color:var(--text);border-radius:10px;padding:12px 15px;font-weight:700;transition:background .12s,transform .12s}.btn:hover:not(:disabled){background:#34475b}.btn:active:not(:disabled){transform:translateY(1px)}.btn.small{padding:8px 10px;font-size:12px;font-weight:650}.btn.approve{background:#215e4a;color:#dcffed;border-color:#3a997b}.btn.approve:hover{background:#287659}.btn.deny{background:#57303a;color:#ffe0df;border-color:#9c5c68}.btn.deny:hover{background:#713e49}.btn.primary{background:#70562c;color:#fff2d6;border-color:#b99053}.btn.primary:hover{background:#816633}.btn.ghost{background:transparent;border-color:var(--line)}.layout{display:grid;grid-template-columns:minmax(320px,345px) minmax(0,1fr);min-height:calc(100vh - 81px);max-width:1550px;margin:auto}.sidebar{border-right:1px solid var(--line);background:#121922;min-width:0;display:flex;flex-direction:column;max-height:calc(100vh - 81px);position:sticky;top:81px}.sidetop{padding:18px;border-bottom:1px solid var(--line)}.bigNumber{font-size:25px;font-weight:800;color:var(--accent2);font-variant-numeric:tabular-nums}.counter{display:flex;justify-content:space-between;align-items:center;gap:12px}.counter div:last-child{font-size:12px;color:var(--muted);text-align:right}.progress{height:5px;border-radius:99px;background:#354456;overflow:hidden;margin:10px 0 16px}.progress i{display:block;background:var(--green);height:100%;width:0}.fields{display:grid;grid-template-columns:1fr;gap:8px}.fields input,.fields select{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 11px;background:#202a34;color:var(--text);font-size:13px}.tabs{display:flex;gap:5px;margin-top:13px;overflow:auto}.tabs button{flex:1;background:transparent;border:0;border-bottom:2px solid transparent;color:var(--muted);font-weight:700;padding:9px 0;font-size:12px;white-space:nowrap}.tabs button.active{color:var(--accent);border-color:var(--accent)}.queueHead{padding:12px 17px;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.queue{overflow:auto;flex:1;padding:10px 11px 16px}.task{width:100%;text-align:left;background:transparent;border:1px solid transparent;padding:13px 12px;border-radius:11px;color:var(--text);margin-bottom:7px}.task:hover{background:#253241}.task.active{background:#2b3541;border-color:#826a45}.taskMeta{color:var(--accent);font-weight:800;font-size:11px;letter-spacing:.55px}.taskTitle{margin-top:3px;font-size:13px;font-weight:680;line-height:1.35}.taskSmall{color:var(--muted);font-size:11px;margin-top:5px}.main{min-width:0;padding:31px clamp(20px,4vw,58px) 60px}.content{max-width:880px;margin:auto}.kicker{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.3px}.status{font-size:12px;border-radius:20px;padding:5px 10px;background:#2b3744;color:#cbd8d7}.status.warm{background:#483c2a;color:#f2d2a6}.status.done{background:#21473f;color:#c2efdf}.status.alert{background:#533a3d;color:#f6b5b7}h2{font-family:Georgia,serif;font-size:clamp(28px,3.1vw,42px);line-height:1.2;letter-spacing:-.4px;margin:13px 0 10px}h3{margin:0 0 8px;font-size:18px;font-family:Georgia,serif}.lead{color:var(--muted);font-size:15px;margin-top:0;margin-bottom:20px}.notice{border-radius:11px;padding:13px 15px;background:#263340;border:1px solid #486178;font-size:13px;margin:15px 0}.notice.alert{background:#342d35;border-color:#795a5f}.notice.approved{background:#26392f;border-color:#4e8068}.paper{background:var(--panel);border:1px solid var(--line);padding:23px 25px;border-radius:var(--radius);margin:18px 0}.paper.emphasis{border-color:#8f7046;background:linear-gradient(145deg,#262b31,#1b2532)}.eyebrow{text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:1.15px;color:var(--accent);margin-bottom:8px}.finding{color:#d7e3e6;font-size:14px;white-space:pre-wrap}.proposal{font-size:16px;white-space:pre-wrap;line-height:1.73;color:#f2f1ec}.proposal strong{font-weight:800}.manuscriptPreview{background:#e8e1d3;color:#312b25;border-radius:12px;padding:23px;margin:15px 0 0;font-family:Georgia,serif;white-space:pre-wrap;font-size:15px;line-height:1.65;max-height:340px;overflow:auto}.subtle{font-size:12px;color:var(--muted)}details{border-top:1px solid var(--line);padding:13px 0;margin:13px 0}summary{cursor:pointer;font-weight:650;font-size:13px;color:#ccdad7}details p{color:#bfcdd2;font-size:13px;white-space:pre-wrap;margin:8px 0}.buttons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:16px}.buttons .btn{min-height:48px}.minorActions{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:9px}.editor{margin:15px 0;background:#1d2935;border:1px solid #546579;border-radius:12px;padding:15px}.editor label{display:block;font-weight:700;font-size:13px;margin-bottom:6px}.editor textarea{width:100%;resize:vertical;background:#0e1721;color:#eef5ef;border:1px solid #526173;border-radius:9px;padding:12px;min-height:100px;line-height:1.6}.editorActions{display:flex;justify-content:flex-end;gap:8px;margin-top:10px}.editor p{font-size:12px;color:var(--muted)}.nextBar{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:18px 0;margin-top:22px}.tiny{font-size:11px;color:var(--muted)}.hidden{display:none!important}.empty{padding:24px;color:#b8c7c9;text-align:center;font-size:14px}.manuscriptEntry{padding:20px 0;border-bottom:1px solid var(--line)}.manuscriptEntry h3{color:var(--accent);font-family:Georgia,serif}.manuscriptEntry pre{font-family:Georgia,serif;white-space:pre-wrap;color:#e9e3d9;line-height:1.8;font-size:15px}.matrix{width:100%;border-collapse:collapse;font-size:12px}.matrix td,.matrix th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}.matrix th{color:var(--accent)}.matrix button{border:0;background:transparent;color:var(--blue);text-align:left;font-weight:700;padding:0}.metaGrid{display:grid;grid-template-columns:145px 1fr;gap:8px 12px;font-size:13px}.metaGrid strong{color:var(--accent)}.metaGrid div{white-space:pre-wrap;overflow-wrap:anywhere}.divider{height:1px;background:var(--line);margin:18px 0}.statGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.statBox{padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.statBox b{display:block;font-size:25px;color:var(--accent);line-height:1.3}.statBox span{font-size:11px;color:var(--muted)}#toast{position:fixed;right:25px;bottom:22px;z-index:50;max-width:min(430px,calc(100vw - 30px));padding:12px 16px;background:#294739;color:#e5fff0;border:1px solid #579076;border-radius:11px;box-shadow:0 13px 30px #0008;font-size:13px}.footerTag{margin-top:16px;font-size:12px;color:var(--muted)}@media(max-width:1050px){.layout{grid-template-columns:minmax(280px,310px) minmax(0,1fr)}.main{padding:24px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){header{position:static;padding:12px 15px;flex-wrap:wrap}.identity h1{font-size:20px}.actionsTop{flex-wrap:wrap}.layout{display:block}.sidebar{position:static;max-height:none;border-right:0}.sidetop{padding:14px}.queue{max-height:220px;overflow:auto}.main{padding:22px 14px 60px}.paper{padding:18px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr))}.metaGrid{grid-template-columns:1fr}.chip{display:none}}
+:root{--bg:#10141c;--panel:#171e29;--panel2:#202a36;--inset:#111924;--line:#344151;--line2:#465361;--text:#eaf0ed;--muted:#aab9bd;--accent:#e9c58a;--accent2:#fde3ab;--green:#94dbc3;--rose:#f4a8aa;--blue:#bbd4f6;--radius:14px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.55}button,textarea,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:3px}header{display:flex;gap:20px;align-items:center;justify-content:space-between;padding:18px 26px;background:#141d29;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.identity{display:flex;align-items:center;gap:14px}.crest{height:44px;width:44px;border:1px solid #8c7043;color:var(--accent);border-radius:12px;display:grid;place-items:center;font-family:Georgia,serif;font-size:28px;background:#2b2927}header h1{margin:0;font-family:Georgia,serif;font-size:25px;line-height:1.2;font-weight:700;letter-spacing:.1px}.sub{font-size:12px;color:var(--muted);margin-top:3px}.actionsTop{display:flex;gap:8px;align-items:center}.chip[data-state="success"]{border-color:#427d68;background:#244539;color:#d9ffea}.chip[data-state="warning"]{border-color:#a68059;background:#4a3c28;color:#ffe5b2}.chip{border:1px solid #4c5b65;background:#26313a;color:#d9e4e1;border-radius:20px;padding:6px 10px;font-size:11px;white-space:nowrap}.btn{border:1px solid #586574;background:#283342;color:var(--text);border-radius:10px;padding:12px 15px;font-weight:700;transition:background .12s,transform .12s}.btn:hover:not(:disabled){background:#34475b}.btn:active:not(:disabled){transform:translateY(1px)}.btn.small{padding:8px 10px;font-size:12px;font-weight:650}.btn.approve{background:#215e4a;color:#dcffed;border-color:#3a997b}.btn.approve:hover{background:#287659}.btn.deny{background:#57303a;color:#ffe0df;border-color:#9c5c68}.btn.deny:hover{background:#713e49}.btn.primary{background:#70562c;color:#fff2d6;border-color:#b99053}.btn.primary:hover{background:#816633}.btn.ghost{background:transparent;border-color:var(--line)}.layout{display:grid;grid-template-columns:minmax(320px,345px) minmax(0,1fr);min-height:calc(100vh - 81px);max-width:1550px;margin:auto}.sidebar{border-right:1px solid var(--line);background:#121922;min-width:0;display:flex;flex-direction:column;max-height:calc(100vh - 81px);position:sticky;top:81px}.sidetop{padding:18px;border-bottom:1px solid var(--line)}.bigNumber{font-size:25px;font-weight:800;color:var(--accent2);font-variant-numeric:tabular-nums}.counter{display:flex;justify-content:space-between;align-items:center;gap:12px}.counter div:last-child{font-size:12px;color:var(--muted);text-align:right}.progress{height:5px;border-radius:99px;background:#354456;overflow:hidden;margin:10px 0 16px}.progress i{display:block;background:var(--green);height:100%;width:0}.fields{display:grid;grid-template-columns:1fr;gap:8px}.fields input,.fields select{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px 11px;background:#202a34;color:var(--text);font-size:13px}.tabs{display:flex;gap:5px;margin-top:13px;overflow:auto}.tabs button{flex:1;background:transparent;border:0;border-bottom:2px solid transparent;color:var(--muted);font-weight:700;padding:9px 0;font-size:12px;white-space:nowrap}.tabs button.active{color:var(--accent);border-color:var(--accent)}.queueHead{padding:12px 17px;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.queue{overflow:auto;flex:1;padding:10px 11px 16px}.task{width:100%;text-align:left;background:transparent;border:1px solid transparent;padding:13px 12px;border-radius:11px;color:var(--text);margin-bottom:7px}.task:hover{background:#253241}.task.active{background:#2b3541;border-color:#826a45}.taskMeta{color:var(--accent);font-weight:800;font-size:11px;letter-spacing:.55px}.taskTitle{margin-top:3px;font-size:13px;font-weight:680;line-height:1.35}.taskSmall{color:var(--muted);font-size:11px;margin-top:5px}.main{min-width:0;padding:31px clamp(20px,4vw,58px) 60px}.content{max-width:880px;margin:auto}.kicker{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.3px}.status{font-size:12px;border-radius:20px;padding:5px 10px;background:#2b3744;color:#cbd8d7}.status.warm{background:#483c2a;color:#f2d2a6}.status.done{background:#21473f;color:#c2efdf}.status.alert{background:#533a3d;color:#f6b5b7}h2{font-family:Georgia,serif;font-size:clamp(28px,3.1vw,42px);line-height:1.2;letter-spacing:-.4px;margin:13px 0 10px}h3{margin:0 0 8px;font-size:18px;font-family:Georgia,serif}.lead{color:var(--muted);font-size:15px;margin-top:0;margin-bottom:20px}.notice{border-radius:11px;padding:13px 15px;background:#263340;border:1px solid #486178;font-size:13px;margin:15px 0}.notice.alert{background:#342d35;border-color:#795a5f}.notice.approved{background:#26392f;border-color:#4e8068}.paper{background:var(--panel);border:1px solid var(--line);padding:23px 25px;border-radius:var(--radius);margin:18px 0}.paper.emphasis{border-color:#8f7046;background:linear-gradient(145deg,#262b31,#1b2532)}.eyebrow{text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:1.15px;color:var(--accent);margin-bottom:8px}.finding{color:#d7e3e6;font-size:14px;white-space:pre-wrap}.proposal{font-size:16px;white-space:pre-wrap;line-height:1.73;color:#f2f1ec}.proposal strong{font-weight:800}.manuscriptPreview{background:#e8e1d3;color:#312b25;border-radius:12px;padding:23px;margin:15px 0 0;font-family:Georgia,serif;white-space:pre-wrap;font-size:15px;line-height:1.65;max-height:340px;overflow:auto}.subtle{font-size:12px;color:var(--muted)}details{border-top:1px solid var(--line);padding:13px 0;margin:13px 0}summary{cursor:pointer;font-weight:650;font-size:13px;color:#ccdad7}details p{color:#bfcdd2;font-size:13px;white-space:pre-wrap;margin:8px 0}.buttons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:16px}.buttons .btn{min-height:48px}.minorActions{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:9px}.editor{margin:15px 0;background:#1d2935;border:1px solid #546579;border-radius:12px;padding:15px}.editor label{display:block;font-weight:700;font-size:13px;margin-bottom:6px}.editor textarea{width:100%;resize:vertical;background:#0e1721;color:#eef5ef;border:1px solid #526173;border-radius:9px;padding:12px;min-height:100px;line-height:1.6}.editorActions{display:flex;justify-content:flex-end;gap:8px;margin-top:10px}.editor p{font-size:12px;color:var(--muted)}.nextBar{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:18px 0;margin-top:22px}.tiny{font-size:11px;color:var(--muted)}.hidden{display:none!important}.empty{padding:24px;color:#b8c7c9;text-align:center;font-size:14px}.manuscriptEntry{padding:20px 0;border-bottom:1px solid var(--line)}.manuscriptEntry h3{color:var(--accent);font-family:Georgia,serif}.manuscriptEntry pre{font-family:Georgia,serif;white-space:pre-wrap;color:#e9e3d9;line-height:1.8;font-size:15px}.matrix{width:100%;border-collapse:collapse;font-size:12px}.matrix td,.matrix th{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}.matrix th{color:var(--accent)}.matrix button{border:0;background:transparent;color:var(--blue);text-align:left;font-weight:700;padding:0}.metaGrid{display:grid;grid-template-columns:145px 1fr;gap:8px 12px;font-size:13px}.metaGrid strong{color:var(--accent)}.metaGrid div{white-space:pre-wrap;overflow-wrap:anywhere}.divider{height:1px;background:var(--line);margin:18px 0}.statGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.statBox{padding:13px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.statBox b{display:block;font-size:25px;color:var(--accent);line-height:1.3}.statBox span{font-size:11px;color:var(--muted)}#toast{position:fixed;right:25px;bottom:22px;z-index:50;max-width:min(430px,calc(100vw - 30px));padding:12px 16px;background:#294739;color:#e5fff0;border:1px solid #579076;border-radius:11px;box-shadow:0 13px 30px #0008;font-size:13px}.footerTag{margin-top:16px;font-size:12px;color:var(--muted)}@media(max-width:1050px){.layout{grid-template-columns:minmax(280px,310px) minmax(0,1fr)}.main{padding:24px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){header{position:static;padding:12px 15px;flex-wrap:wrap}.identity h1{font-size:20px}.actionsTop{flex-wrap:wrap}.layout{display:block}.sidebar{position:static;max-height:none;border-right:0}.sidetop{padding:14px}.queue{max-height:220px;overflow:auto}.main{padding:22px 14px 60px}.paper{padding:18px}.buttons{grid-template-columns:repeat(2,minmax(0,1fr))}.metaGrid{grid-template-columns:1fr}.chip{display:none}}
 .first-run{display:flex;gap:20px;align-items:center;justify-content:space-between;margin:22px auto 0;padding:20px 24px;max-width:1050px;border:1px solid #8f7046;background:#242b32;border-radius:14px}.first-run[hidden]{display:none}.first-run strong{font-family:Georgia,serif;font-size:20px;color:#f7e0b8}.first-run p{color:#d0dddf;margin:6px 0 0;font-size:14px}.first-run button{white-space:nowrap}.empty-guide{font-size:14px}.empty-guide button{margin-top:10px}@media(max-width:760px){.first-run{margin:12px;flex-direction:column;align-items:stretch}.first-run button{white-space:normal}}
+#cloudPanel{margin:10px auto;max-width:1050px;background:#1e2a37;border:1px solid var(--line2);border-radius:13px;padding:18px 22px;position:relative}#cloudPanel[hidden],#cloudConflict[hidden],#cloudLoginArea[hidden]{display:none}#cloudPanel h2{font-size:24px;margin:0 0 9px}#cloudPanel p{font-size:13px;color:var(--muted)}#cloudPanel input{min-width:240px;background:#0e1721;color:#eef5ef;border:1px solid #526173;border-radius:9px;padding:10px}#cloudPanel .cloudControls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#cloudPanel .cloudConflict{background:#493c28;padding:12px;border-radius:10px;margin:14px 0;border:1px solid #a68059}#cloudPanel .cloudConflict p{color:#ffebb8}#cloudPanel .cloudHint{font-size:12px}
 </style>
 </head><body>
-<header><div class="identity"><div class="crest">✦</div><div><h1>Crônicas de Crisóres</h1><div class="sub">Conselho Editorial · Livro de Regras · Web v0.6</div></div></div><div class="actionsTop"><button class="btn small" id="exportJson">↓ Exportar JSON</button><label class="btn small" for="importFile" tabindex="0">↑ Importar JSON</label><input id="importFile" type="file" accept=".json,application/json" hidden><span class="chip">Dados somente neste navegador</span></div></header>
-<section id="firstRun" class="first-run" hidden><div><strong>Bem-vindo ao Conselho Editorial de Crisóres</strong><p>Para proteger sua obra, o portal publicado não traz cards nem trechos do livro. Na primeira visita, importe seu backup JSON v0.6. As decisões serão armazenadas apenas neste navegador. Exporte um novo JSON periodicamente para não perder o histórico.</p></div><button class="btn primary" id="startImport" type="button">↑ Importar meu backup JSON</button></section>
+<header><div class="identity"><div class="crest">✦</div><div><h1>Crônicas de Crisóres</h1><div class="sub">Conselho Editorial · Livro de Regras · Web v0.7</div></div></div><div class="actionsTop"><button class="btn small" id="exportJson">↓ Exportar JSON</button><label class="btn small" for="importFile" tabindex="0">↑ Importar JSON</label><input id="importFile" type="file" accept=".json,application/json" hidden><button type="button" class="btn small" id="cloudButton">☁ Nuvem</button><span class="chip" id="cloudStatus" role="status" aria-live="polite">Salvo neste navegador · nuvem em configuração</span></div></header>
+<section id="cloudPanel" hidden><div class="cloudControls" style="justify-content:space-between"><h2>Sincronização privada</h2><button id="cloudClose" class="btn small ghost" type="button">Fechar</button></div><p id="cloudMessage">O portal continua salvando suas decisões neste navegador. A conexão privada está em preparação.</p><div id="cloudLoginArea" hidden><div class="cloudControls"><input id="cloudEmail" type="email" autocomplete="email" placeholder="Seu e-mail para acesso" aria-label="E-mail"><button id="cloudLogin" class="btn small primary" type="button">Receber link de acesso</button><button id="cloudLogout" class="btn small ghost" type="button">Sair da conta</button></div><p id="cloudAccount"></p><div id="cloudConflict" class="cloudConflict" hidden><strong>Existem duas versões diferentes das decisões</strong><p>Escolha qual versão deve prevalecer. Nenhuma é substituída automaticamente.</p><div class="cloudControls"><button id="cloudUseRemote" class="btn small" type="button">Usar dados da nuvem</button><button id="cloudUseLocal" class="btn small" type="button">Manter este navegador</button></div></div></div><p class="cloudHint">O aplicativo nunca publica seus cards no GitHub. Antes de ativar a nuvem, precisamos configurar acesso por usuário e banco privado.</p></section><section id="firstRun" class="first-run" hidden><div><strong>Bem-vindo ao Conselho Editorial de Crisóres</strong><p>Para proteger sua obra, o portal publicado não traz cards nem trechos do livro. Na primeira visita, importe seu backup JSON v0.6. As decisões serão armazenadas apenas neste navegador. Exporte um novo JSON periodicamente para não perder o histórico.</p></div><button class="btn primary" id="startImport" type="button">↑ Importar meu backup JSON</button></section>
 <div class="layout"><aside class="sidebar"><div class="sidetop"><div class="counter"><div><div class="bigNumber" id="statReady">0</div><div class="tiny">propostas prontas</div></div><div><span id="statApproved">0</span> decisões aprovadas registradas<br><span id="statV5Approved">0</span> aprovações de soluções concretas</div></div><div class="progress"><i id="progress"></i></div><div class="fields"><input id="search" placeholder="Buscar código, nome ou tema" aria-label="Pesquisar tarefa"><select id="volume" aria-label="Volume"><option value="Volume I">Volume I · Livro do Jogador</option><option value="">Toda a coleção</option><option value="Coleção">Organização editorial</option><option value="Volume II">Volume II · Monstros e Tesouros</option><option value="Volume III">Volume III · Oráculo</option><option value="Volume IV">Volume IV · Aventuras</option></select><select id="filter" aria-label="Filtro de tarefas"><option value="ready">Para você decidir</option><option value="review">Comentários e edições</option><option value="deferred">Para depois</option><option value="approved">Aprovadas</option><option value="working">Musa preparando</option><option value="linked">Duplicadas / administrativas</option><option value="all">Todas as tarefas</option></select></div><div class="tabs"><button data-tab="decisions" class="active">Decisões</button><button data-tab="manuscript">Manuscrito</button><button data-tab="inventory">Inventário</button></div></div><div class="queueHead"><span id="queueLabel">Fila de decisões</span><span class="tiny">↑ ↓ navegam</span></div><div class="queue" id="queue"></div></aside>
 <main class="main"><section id="decisions" class="content"><div class="kicker"><span id="cardMeta"></span><span id="cardState" class="status"></span></div><h2 id="cardTitle"></h2><p id="cardLead" class="lead"></p><div class="notice hidden" id="legacyNotice"></div><div class="paper"><div class="eyebrow">O que encontrei</div><div id="finding" class="finding"></div></div><div class="paper emphasis"><div class="eyebrow">Minha solução para você avaliar</div><div id="proposal" class="proposal"></div><details id="manuscriptDisclosure" class="hidden"><summary>Ver texto sugerido para o Livro de Regras</summary><div id="manuscriptPreview" class="manuscriptPreview"></div></details></div><div id="noApprovalNotice" class="notice hidden"></div><button id="reopenApproval" class="btn small ghost hidden" type="button" title="Corrigir aprovação feita por engano sem apagar o histórico">↶ Reabrir aprovação para comentar</button><div id="buttons" class="buttons"><button class="btn approve" id="approve">✓ Aprovar</button><button class="btn deny" id="deny">✕ Negar</button><button class="btn" id="comment">◌ Comentar</button><button class="btn" id="edit">✎ Editar</button></div><div class="minorActions"><button class="btn small ghost" id="later">◷ Não sei / Depois</button><span class="tiny">Sua decisão salva localmente</span></div><div class="editor hidden" id="editor"><label id="editorLabel" for="editorText">Seu comentário</label><textarea id="editorText" rows="5"></textarea><div id="editorText2Wrap" class="hidden"><label for="editorText2">Trecho para o livro (opcional)</label><textarea id="editorText2" rows="8"></textarea></div><p id="editorHelp"></p><div class="editorActions"><button id="cancelEditor" class="btn small ghost">Cancelar</button><button id="submitEditor" class="btn small primary">Salvar</button></div></div><details><summary>Justificativa, fontes e alternativa</summary><div class="metaGrid"><strong>Justificativa</strong><div id="why"></div><strong>Alternativa</strong><div id="alternative"></div><strong>Fonte</strong><div id="evidence"></div><strong>Área e prioridade</strong><div id="area"></div><strong>Critério</strong><div id="acceptance"></div><strong>Dependências</strong><div id="dependencies"></div></div></details><details><summary>Histórico original e decisões anteriores</summary><div id="history" class="finding"></div></details><div class="nextBar"><button id="prev" class="btn small ghost">← Anterior</button><button id="next" class="btn small primary">Próxima →</button></div><p class="footerTag">Aprovação de texto não equivale a playtest ou revisão gráfica. O portal guarda o histórico e não muda regras aprovadas sem uma nova autorização.</p></section>
-<section id="manuscript" class="content hidden"><div class="kicker">MANUSCRITO MESTRE · SOMENTE TEXTO APROVADO</div><h2>Livro de Regras</h2><p class="lead">Exibição local dos trechos com aprovação explícita. O conteúdo original ainda não aprovado continua nas fontes, sem alterações.</p><div class="statGrid"><div class="statBox"><b id="manuscriptCount">0</b><span>Trechos reunidos</span></div><div class="statBox"><b id="manuscriptCurrent">0</b><span>Soluções concretas aprovadas</span></div><div class="statBox"><b>1.0</b><span>Meta editorial futura</span></div></div><div class="notice">O manuscrito não é um arquivo DOCX nesta etapa. Ele é incluído no backup JSON e pode ser consolidado com a Musa quando você exportar o arquivo.</div><button id="copyManuscript" class="btn small">Copiar texto aprovado</button><div id="manuscriptBody"></div></section>
+<section id="manuscript" class="content hidden"><div class="kicker">MANUSCRITO MESTRE · SOMENTE TEXTO APROVADO</div><h2>Livro de Regras</h2><p class="lead">Exibição local dos trechos com aprovação explícita. O conteúdo original ainda não aprovado continua nas fontes, sem alterações.</p><div class="statGrid"><div class="statBox"><b id="manuscriptCount">0</b><span>Trechos reunidos</span></div><div class="statBox"><b id="manuscriptCurrent">0</b><span>Soluções concretas aprovadas</span></div><div class="statBox"><b>1.0</b><span>Meta editorial futura</span></div></div><div class="notice">O manuscrito ainda não é um DOCX. Ele é preservado junto às decisões no navegador e, após a conexão privada ser ativada, poderá ser sincronizado na nuvem.</div><button id="copyManuscript" class="btn small">Copiar texto aprovado</button><div id="manuscriptBody"></div></section>
 <section id="inventory" class="content hidden"><div class="kicker">ACERVO E CONTROLE · CÓDIGOS PRESERVADOS</div><h2>Inventário completo</h2><p class="lead">Duplicados e tarefas editoriais internas não são jogados fora. Eles ficam registrados, mas não pedem sua aprovação.</p><div id="inventoryStats" class="statGrid"></div><div id="inventoryTable" style="overflow-x:auto;margin-top:18px"></div></section></main></div>
 <div id="toast" class="hidden" role="status" aria-live="polite"></div>
 <script id="seed" type="application/json">{"project": "Crônicas de Crisóres | RPG de Mesa | Livro de Regras", "version": "0.6", "cards": []}</script>
@@ -27,7 +28,7 @@ const esc=s=>String(s||'');
 function v5(c){return c.editorialV5||{kind:'working',decision:'Em preparo',history:[]}}
 function countIf(f){return cards.filter(f).length}
 function toast(msg){const e=$('toast');e.textContent=msg;e.classList.remove('hidden');if(toastHandle)clearTimeout(toastHandle);toastHandle=setTimeout(()=>e.classList.add('hidden'),4500)}
-function save(){try{localStorage.setItem(STORE,JSON.stringify({project:BASE.project,version:'0.6',cards}));return true}catch(e){toast('Armazenamento local indisponível. Exporte o backup JSON para preservar o trabalho.');return false}}
+function save(){try{localStorage.setItem(STORE,JSON.stringify({project:BASE.project,version:'0.6',cards}));window.dispatchEvent(new Event('crisores:local-save'));return true}catch(e){toast('Armazenamento local indisponível. Exporte o backup JSON para preservar o trabalho.');return false}}
 function load(){try{const s=localStorage.getItem(STORE);if(!s)return;const obj=JSON.parse(s);if(!Array.isArray(obj.cards))return;const map=new Map(cards.map(c=>[c.id,c]));for(const inc of obj.cards){if(!inc.id)continue;const base=map.get(inc.id);if(!base){map.set(inc.id,inc);continue}const next={...base,...inc};if(!inc.editorialV5)next.editorialV5=base.editorialV5;map.set(inc.id,next)}cards=[...map.values()]}catch(e){toast('Não foi possível ler decisões locais. Importe o JSON salvo para restaurá-las.')}}
 function countPending(){return countIf(c=>v5(c).kind==='ready' && v5(c).decision==='Pendente')}
 function matchesFilter(c){const r=v5(c),f=$('filter').value;if(f==='ready')return r.kind==='ready'&&r.decision==='Pendente';if(f==='review')return r.kind==='ready'&&['Comentado','Edição pendente'].includes(r.decision);if(f==='deferred')return r.kind==='ready'&&r.decision==='Depois';if(f==='approved')return r.decision==='Aprovado'||(c.decision==='Aprovado'&&r.kind!=='ready');if(f==='working')return ['working','internal'].includes(r.kind);if(f==='linked')return ['linked','internal'].includes(r.kind);return true}
@@ -76,6 +77,223 @@ $('startImport').onclick=()=>$('importFile').click();
 function syncFirstRun(){ $('firstRun').hidden=cards.length>0; }
 const priorRender=render;
 render=function(){priorRender();syncFirstRun();};
+window.CrisoresPortal={
+  getSnapshot(){return {project:BASE.project,version:'0.6',cards:clone(cards)}},
+  applySnapshot(value){
+    if(!value||!Array.isArray(value.cards)||!value.cards.every(c=>c&&typeof c.id==='string'&&typeof c.title==='string'))return false;
+    const existing=new Map(cards.map(c=>[c.id,c]));
+    for(const c of value.cards){const old=existing.get(c.id);existing.set(c.id,{...old,...clone(c)});}
+    cards=Array.from(existing.values());
+    save();render();return true;
+  }
+};
 load();render();switchTab('decisions');
+</script>
+<script>
+/* Crônicas de Crisóres | Salvamento privado opcional via Supabase.
+ * Sem cloud-config.json, nenhum conteúdo autoral é enviado pela rede.
+ * O salvamento local existente do v0.6 permanece soberano em caso de falhas.
+ */
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  let client=null, user=null, revision=null, ready=false, paused=false;
+  let queued=false, saving=false, timer=null, hasChanges=false, disposed=false, initialising=false;
+  let remoteSnapshot=null, remoteRevision=null;
+
+  function show(message, level='neutral') {
+    const b=$('cloudStatus');
+    if(!b) return;
+    b.textContent=message;
+    b.dataset.state=level;
+    b.title=message;
+    const note=$('cloudMessage');
+    if(note) note.textContent=message;
+  }
+  function panel(open) { const el=$('cloudPanel'); if(el) el.hidden=!open; }
+  const portal=()=>window.CrisoresPortal;
+  function snapshot(){ return portal()?.getSnapshot?.() || null; }
+  function sameCards(a,b){
+    return Array.isArray(a?.cards) && Array.isArray(b?.cards) && JSON.stringify(a.cards)===JSON.stringify(b.cards);
+  }
+  function noteFailure(prefix, err){
+    console.error('Crisores cloud:',prefix,err);
+    show(prefix+'; dados preservados neste navegador','warning');
+  }
+  function conflict(message, remote, rev){
+    paused=true;ready=false;remoteSnapshot=remote;remoteRevision=rev;
+    show(message+' · decisão necessária','warning');
+    if($('cloudConflict')) $('cloudConflict').hidden=false;
+  }
+  function clearConflict(){
+    if($('cloudConflict')) $('cloudConflict').hidden=true;
+    paused=false;remoteSnapshot=null;remoteRevision=null;
+  }
+  async function lookup(){
+    const r=await client.from('editorial_documents')
+      .select('snapshot,revision,updated_at').eq('user_id',user.id).maybeSingle();
+    if(r.error) throw r.error;
+    return r.data;
+  }
+  async function begin(){
+    if(!client||!user||initialising) return;
+    initialising=true;
+    ready=false;
+    show('Verificando documentos salvos…');
+    try{
+      const row=await lookup(), local=snapshot();
+      if(!local){show('A interface ainda não carregou os cards','warning');return;}
+      if(!row){
+        if(!Array.isArray(local.cards)||!local.cards.length){
+          show('Não há cards para sincronizar; preserve seu backup antigo','warning');
+          return;
+        }
+        const inserted=await client.from('editorial_documents').insert({user_id:user.id,snapshot:local,revision:1}).select('revision').single();
+        if(inserted.error){
+          if(inserted.error.code==='23505'){
+            const newer=await lookup();
+            conflict('Outro dispositivo criou um documento',newer?.snapshot,newer?.revision);
+            return;
+          }
+          throw inserted.error;
+        }
+        revision=1;ready=true;clearConflict();show('Salvo na nuvem ✓','success');return;
+      }
+      revision=row.revision;
+      if(sameCards(row.snapshot,local)){
+        ready=true;clearConflict();show('Sincronizado na nuvem ✓','success');return;
+      }
+      if(!Array.isArray(local.cards)||local.cards.length===0){
+        const applied=portal()?.applySnapshot?.(row.snapshot);
+        if(!applied){show('Falha ao recuperar dados locais','warning');return;}
+        ready=true;clearConflict();show('Recuperado da nuvem ✓','success');return;
+      }
+      conflict('Este navegador e a nuvem possuem decisões diferentes',row.snapshot,row.revision);
+    }catch(e){noteFailure('Nuvem indisponível',e);}
+    finally{initialising=false;}
+  }
+  function schedule(){
+    if(!ready && !paused && user){begin();return;}
+    if(!ready||paused||!user) return;
+    hasChanges=true;
+    if(timer)clearTimeout(timer);
+    show('Alterações salvas no navegador · sincronização pendente');
+    timer=setTimeout(flush,1300);
+  }
+  async function flush(){
+    if(!ready||paused||!user||!hasChanges||saving)return;
+    saving=true;hasChanges=false;
+    const local=snapshot(),expected=revision;
+    if(!local){saving=false;return;}
+    show('Salvando na nuvem…');
+    try{
+      const next=expected+1;
+      const r=await client.from('editorial_documents').update({snapshot:local,revision:next})
+        .eq('user_id',user.id).eq('revision',expected).select('revision').maybeSingle();
+      if(r.error)throw r.error;
+      if(!r.data){
+        const newer=await lookup();
+        conflict('Conflito de versões; nenhuma decisão foi sobrescrita',newer?.snapshot,newer?.revision);
+        return;
+      }
+      revision=r.data.revision;
+      show('Salvo na nuvem ✓','success');
+    }catch(e){
+      hasChanges=true;
+      noteFailure('Falha ao sincronizar',e);
+    }finally{
+      saving=false;
+      if(ready&&!paused&&hasChanges){if(timer)clearTimeout(timer);timer=setTimeout(flush,2000);}
+    }
+  }
+  async function useRemote(){
+    if(!remoteSnapshot||!portal())return;
+    if(!confirm('Substituir os cards DESTE navegador pelos dados da nuvem? O conteúdo local atual não poderá ser recuperado sem um backup anterior.'))return;
+    const applied=portal().applySnapshot(remoteSnapshot);
+    if(!applied)return show('Não foi possível restaurar os cards da nuvem','warning');
+    revision=remoteRevision;clearConflict();ready=true;
+    show('Dados da nuvem carregados ✓','success');
+  }
+  async function useLocal(){
+    if(!user||!client)return;
+    if(!confirm('Salvar a versão DESTE navegador por cima da versão da nuvem? Use somente se deseja substituir as decisões remotas.'))return;
+    try{
+      const old=await lookup(), local=snapshot();
+      if(!old||!local){show('Não foi possível conferir o estado remoto','warning');return;}
+      if(old.revision!==remoteRevision){
+        conflict('O documento remoto mudou; reconecte para conferir',old.snapshot,old.revision);return;
+      }
+      const next=old.revision+1;
+      const r=await client.from('editorial_documents').update({snapshot:local,revision:next})
+        .eq('user_id',user.id).eq('revision',old.revision).select('revision').maybeSingle();
+      if(r.error)throw r.error;
+      if(!r.data){const newer=await lookup();conflict('Outro computador modificou os dados; nenhuma versão foi apagada',newer?.snapshot,newer?.revision);return;}
+      revision=next;clearConflict();ready=true;hasChanges=false;show('Versão deste navegador salva na nuvem ✓','success');
+    }catch(e){noteFailure('Não foi possível resolver o conflito',e);}
+  }
+  async function signIn(){
+    if(!client)return;
+    const email=$('cloudEmail')?.value.trim();
+    if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      show('Informe um e-mail válido para receber o acesso','warning');return;
+    }
+    try{
+      show('Enviando link de acesso…');
+      const redirect=location.origin+location.pathname;
+      const {error}=await client.auth.signInWithOtp({email,options:{emailRedirectTo:redirect}});
+      if(error)throw error;
+      show('Confira seu e-mail e clique no link de acesso','neutral');
+    }catch(e){noteFailure('Falha ao enviar acesso',e);}
+  }
+  async function signOut(){
+    if(!client)return;
+    try{
+      await client.auth.signOut();
+      user=null;revision=null;ready=false;clearConflict();
+      show('Desconectado da nuvem · dados locais preservados');
+      if($('cloudAccount'))$('cloudAccount').textContent='';
+    }catch(e){noteFailure('Falha ao desconectar',e);}
+  }
+  async function onSession(){
+    const {data,error}=await client.auth.getUser();
+    if(error||!data?.user){user=null;ready=false;show('Entre com seu e-mail para ativar a nuvem');return;}
+    if(user?.id===data.user.id && ready)return;
+    user=data.user;
+    if($('cloudAccount')) $('cloudAccount').textContent='Conectado: '+(user.email||'conta privada');
+    await begin();
+  }
+  async function boot(){
+    if($('cloudButton'))$('cloudButton').onclick=()=>panel($('cloudPanel').hidden);
+    if($('cloudClose'))$('cloudClose').onclick=()=>panel(false);
+    if($('cloudLogin'))$('cloudLogin').onclick=signIn;
+    if($('cloudLogout'))$('cloudLogout').onclick=signOut;
+    if($('cloudUseRemote'))$('cloudUseRemote').onclick=useRemote;
+    if($('cloudUseLocal'))$('cloudUseLocal').onclick=useLocal;
+    window.addEventListener('crisores:local-save',schedule);
+    show('Salvo neste navegador · nuvem em configuração');
+    let config;
+    try{
+      const r=await fetch('./cloud-config.json',{cache:'no-store'});
+      if(!r.ok)return;
+      config=await r.json();
+    }catch(e){return;}
+    const url=config?.url,key=config?.publishableKey||config?.anonKey;
+    if(typeof url!=='string'||!/^https:\/\/[-a-z0-9]+\.supabase\.co$/i.test(url)||typeof key!=='string'||key.length<40){
+      show('Configuração incompleta · salvamento local ativo','warning');return;
+    }
+    try{
+      const sdk=await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');
+      client=sdk.createClient(url,key,{
+        auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,
+          storageKey:'crisores-editorial-auth-v1'},
+      });
+      if($('cloudLoginArea'))$('cloudLoginArea').hidden=false;
+      client.auth.onAuthStateChange(()=>setTimeout(()=>{if(!disposed)onSession()},0));
+      await onSession();
+    }catch(e){noteFailure('Não foi possível inicializar a nuvem',e);}
+  }
+  document.addEventListener('DOMContentLoaded',boot,{once:true});
+})();
+
 </script>
 </body></html>
