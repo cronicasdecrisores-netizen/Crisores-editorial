@@ -1,6 +1,6 @@
 # Crônicas de Crisóres | Conselho Editorial
 
-Portal de decisões editoriais do RPG de mesa **Crônicas de Crisóres**, de autoria de Jhonathan Fernandes Gouvêa.
+Portal de decisões editoriais do RPG de mesa **Crônicas de Crisóres**, um projeto autoral independente.
 
 **Portal:** https://cronicasdecrisores-netizen.github.io/Crisores-editorial/
 
