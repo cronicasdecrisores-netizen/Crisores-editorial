@@ -1,30 +1,25 @@
 # Crônicas de Crisóres | Conselho Editorial
 
-Interface web do portal editorial do RPG de mesa **Crônicas de Crisóres**.
+Portal de decisões editoriais do RPG de mesa **Crônicas de Crisóres**, de autoria de Jhonathan Fernandes Gouvêa.
 
-## Proteção dos dados
+**Portal:** https://cronicasdecrisores-netizen.github.io/Crisores-editorial/
 
-Este repositório inclui somente o aplicativo (arquivo `index.html`). **Não publique nele o JSON de backup, os documentos do livro, fichas, mapas nem o Manuscrito Mestre.**
+## Estado atual: v0.7 (nuvem em preparação)
 
-Ao abrir o site pela primeira vez:
-1. Clique em **Importar meu backup JSON**.
-2. Selecione o arquivo `crisores_editorial_consolidado_v06.json` que foi fornecido privadamente na conversa.
-3. Edite e aprove os cards.
-4. Use **Exportar JSON** regularmente. Envie o arquivo à Musa no ChatGPT para consolidar novas decisões.
+- A interface é publicada no GitHub Pages e pode ser atualizada sem baixar novos arquivos HTML.
+- **O salvamento no navegador funciona** usando a mesma chave de armazenamento da v0.6; suas decisões locais não são apagadas nesta atualização.
+- O módulo opcional de sincronização privada foi preparado, mas **não está ativo enquanto o Supabase não for configurado e validado**.
+- Para configurar autenticação por e-mail, banco privado com RLS e prevenção de conflitos, consulte [CLOUD_SETUP.md](CLOUD_SETUP.md).
+- A conexão com o Supabase **não significa** automaticamente que a Musa tenha acesso aos registros pelo ChatGPT. Isso depende de autorização separada.
 
-As decisões ficam no armazenamento local do navegador usado. Elas **não são sincronizadas** entre navegadores, computadores ou conversas. Limpar os dados do navegador poderá apagá-las; mantenha backups.
+## Proteção da obra
 
-## Hospedagem GitHub Pages
+**Este repositório público contém apenas o código do aplicativo e documentação técnica.**
 
-**GitHub Free:** o GitHub Pages normalmente exige que o repositório seja **público**. O GitHub Pages em repositórios privados depende de um plano compatível. Mesmo a partir de um repositório privado, sites Pages são geralmente públicos; não use Pages como controle de acesso a dados do livro.
+Não coloque aqui: backups JSON com cards, textos do Manuscrito Mestre, planilhas de regras, arquivos ZIP originais, mapas, arte protegida, tokens de autenticação ou chave service_role.
 
-Se optar por publicar o código:
-- Em **Settings → Pages**, escolha **Deploy from a branch**, **main**, **/(root)** e **Save**.
-- O endereço esperado é `https://cronicasdecrisores-netizen.github.io/Crisores-editorial/` após a implantação ser concluída.
-- A implantação e a disponibilização do endereço devem ser confirmadas no próprio GitHub.
+A interface vazia publicada contém **zero cards e zero trechos do livro embutidos**. Suas decisões permanecem no navegador. Após a configuração do banco, elas serão guardadas em uma tabela privada por usuário.
 
-O site publica **apenas a interface vazia**. Nunca altere `index.html` para embutir seus 97 cards ou decisões privadas.
+## Recuperação dos dados
 
-## Atualizações
-
-Atualizações de código podem ser publicadas no mesmo `index.html`, sem necessidade de baixar novas versões do portal. Elas não alteram automaticamente os dados já armazenados no navegador. Faça backup antes de qualquer migração.
+Em caso de problemas de rede, o salvamento local continua funcionando. Até a nuvem estar validada, preserve seus backups existentes e não limpe o armazenamento do navegador. O uso de dois computadores requer primeiro ativar e testar a sincronização.
