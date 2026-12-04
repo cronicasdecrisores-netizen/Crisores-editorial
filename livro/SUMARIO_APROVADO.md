@@ -29,3 +29,7 @@ O arquivo de imagem apresentado pelo autor no ChatGPT é a referência visual de
 **Avisos editoriais:** Não inferir os títulos oficiais a partir do texto potencialmente incorreto inserido por geração de imagem. As páginas internas definitivas devem usar texto editável, fonte que suporte corretamente português e paginação calculada na composição final, nunca números inventados. A estética é inspirada no aspecto de livros ilustrados de RPG de fantasia; não copiar conteúdo, diagramação identificável ou elementos protegidos de D&D.
 
 **Próxima página:** Abertura do Capítulo 1: *Bem-vindo a Crisóres e como jogar*.
+
+## Cópia da arte aprovada
+
+Arquivo: CRISORES_SUMARIO_APROVADO_V01.png no Google Drive privado do projeto. Confirmado o upload da arte aprovada, preservando a referência visual para reprodução com texto editável. O arquivo não está incorporado como imagem binária ao repositório público.
