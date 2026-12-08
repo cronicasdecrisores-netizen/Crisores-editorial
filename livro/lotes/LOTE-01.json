@@ -1,0 +1,53 @@
+{
+  "schema": "crisores-book-batch-v1",
+  "id": "LOTE-01",
+  "volume": "I",
+  "editorial_status": "EDICAO_DE_TRABALHO",
+  "date": "2026-12-08",
+  "medium": "A5",
+  "pages": 20,
+  "artwork": {
+    "cover": "Capa A5 oficial já aprovada; master privado",
+    "sumario": "Sumário visual aprovado; master privado"
+  },
+  "chapters": [
+    {
+      "n": 1,
+      "name": "Bem-vindo a Crisóres e como jogar",
+      "status": "texto parcial diagramado"
+    },
+    {
+      "n": 3,
+      "name": "Criação de personagens",
+      "status": "tutorial aprovado diagramado; ficha completa pendente"
+    },
+    {
+      "n": 4,
+      "name": "Raças e culturas",
+      "status": "trechos aprovados diagramados; fichas completas pendentes"
+    },
+    {
+      "n": 6,
+      "name": "Atributos e testes de 2D10",
+      "status": "testes e críticos diagramados; exemplos adicionais pendentes"
+    },
+    {
+      "n": 8,
+      "name": "Combate e condições",
+      "status": "trechos aprovados diagramados; playtest e condições pendentes"
+    },
+    {
+      "n": 10,
+      "name": "Armas, armaduras, itens, dinheiro e inventário",
+      "status": "trechos aprovados diagramados; catálogos pendentes"
+    }
+  ],
+  "files": {
+    "pdf": "CRISORES_LIVRO_VOLUME_I_LOTE_01_A5.pdf",
+    "pdf_sha256": "30165d406ca2130a9e48af9cf73bed3c84d630c03d3e4fa18e98cce4a238daf6",
+    "editable_zip": "CRISORES_LOTE_01_FONTES_EDITAVEIS.zip",
+    "zip_sha256": "6e469cabc94f6223528a71231af48bba080084efdfed7c6c15b0e20159829ea2"
+  },
+  "privacy": "ARQUIVOS_COMPLETOS_NAO_PUBLICADOS_NO_REPOSITORIO_PUBLICO",
+  "notes": "Prova criada com fontes reais de Crônicas de Crisóres e decisões do Conselho Editorial; aprovação página a página não exigida. Binários e textos integrais reservados para repositório privado."
+}
